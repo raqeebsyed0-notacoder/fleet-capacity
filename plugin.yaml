@@ -1,0 +1,8 @@
+name: fleet-capacity
+version: 0.1.0
+description: "Fleet Capacity Space: read-only provider capacity snapshot, route matrix and thresholds, with a pre_tool_call gate on delegate_task at the 90 percent non-critical reserve line."
+author: "Raqeeb Syed Hussain (Euphoria)"
+provides_tools: []
+provides_hooks:
+  - pre_tool_call
+requires_hermes: ">=0.21"

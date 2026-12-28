@@ -1,0 +1,13 @@
+{
+  "name": "fleet-capacity",
+  "label": "Fleet Capacity",
+  "description": "Read only fleet capacity snapshot: provider utilisation, gate state, route matrix and thresholds.",
+  "icon": "Activity",
+  "version": "0.1.0",
+  "tab": {
+    "path": "/fleet-capacity",
+    "position": "after:skills"
+  },
+  "entry": "dist/index.js",
+  "api": "plugin_api.py"
+}
